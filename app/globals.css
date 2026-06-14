@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #0A0E1A;
+  --foreground: #F3F4F6;
+}
+
+body {
+  color: var(--foreground);
+  background-color: var(--background);
+}
+
+/* Custom Scrollbar for Cinematic Feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #05070D;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1A233A;
+  border: 2px solid #05070D;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #F0C040;
+}
+
+/* Custom glow utility */
+.glow-gold {
+  box-shadow: 0 0 15px rgba(240, 192, 64, 0.15);
+}
+
+.glow-gold-hover:hover {
+  box-shadow: 0 0 25px rgba(240, 192, 64, 0.3);
+}
+
+.glow-purple {
+  box-shadow: 0 0 15px rgba(44, 27, 77, 0.4);
+}
+
+.glow-purple-hover:hover {
+  box-shadow: 0 0 25px rgba(44, 27, 77, 0.6);
+}
+
+/* Text stroke for titles */
+.text-stroke-gold {
+  -webkit-text-stroke: 1px rgba(240, 192, 64, 0.2);
+}
